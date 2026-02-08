@@ -23,8 +23,8 @@ A powerful Retrieval-Augmented Generation (RAG) application built entirely with 
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd opensource_rag
+git clone https://github.com/soulpage/Opensource-RAG.git
+cd Opensource-RAG
 ```
 
 ### 2. Install Python Dependencies
@@ -81,11 +81,13 @@ opensource_rag/
 ├── app.py                 # Streamlit web application
 ├── rag_pipeline.py        # Main RAG orchestration
 ├── vector_store.py        # ChromaDB vector database management
-├── llm_client.py          # Ollama LLM client
+├── llm_client.py          # Hugging Face Transformers LLM client
 ├── document_processor.py  # Document processing and chunking
 ├── config.py              # Configuration settings
 ├── requirements.txt       # Python dependencies
 ├── README.md              # This file
+├── LICENSE                # MIT License
+├── run.sh                 # Quick start script
 └── .gitignore            # Git ignore rules
 ```
 
@@ -178,8 +180,3 @@ If you need to reset the vector database, use the "Clear Database" button in the
 - [ChromaDB Documentation](https://docs.trychroma.com/)
 - [Streamlit Documentation](https://docs.streamlit.io/)
 - [RAG Paper](https://arxiv.org/abs/2005.11401)
-
----
-
-Made with ❤️ using open-source technologies
-
