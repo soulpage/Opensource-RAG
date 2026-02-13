@@ -37,11 +37,21 @@ pip install -r requirements.txt
 
 ## 🎯 Usage
 
-### Quick Start (Recommended)
+### Manual Start
 
-```bash
-./run.sh
-```
+Alternatively, you can start manually:
+
+## Usage
+
+**Run the application**:
+   Double-click `run.bat` or run:
+   ```bash
+   run.bat
+   ```
+   Or using python directly:
+   ```bash
+   python run_app.py
+   ```
 
 This script will:
 - Create a virtual environment (if needed)
@@ -49,21 +59,7 @@ This script will:
 - Load the LLM model (first run will download it)
 - Start the Streamlit application
 
-### Manual Start
 
-Alternatively, you can start manually:
-
-```bash
-# Create virtual environment (first time only)
-python3 -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Start the application
-streamlit run app.py
-```
 
 The application will open in your browser at `http://localhost:8501`
 
